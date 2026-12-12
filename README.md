@@ -22,6 +22,10 @@ TL;DR for developer documentation - a ridiculous collection of cheat sheets that
 
 ---
 
+## Request and vote on topics
+
+Browse the [requested topics](https://github.com/brucebentley/cheatsheets/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Cheatsheet+Request%3A%22) and vote by adding a 👍 reaction to the original issue. If your topic is not listed, [request a new cheatsheet](https://github.com/brucebentley/cheatsheets/issues/new?title=Cheatsheet%20Request:%20APP_NAME_HERE) and replace `APP_NAME_HERE` with the topic.
+
 See [CONTRIBUTING.md](CONTRIBUTING.md) for developer notes.
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/brucebentley/cheatsheets)
